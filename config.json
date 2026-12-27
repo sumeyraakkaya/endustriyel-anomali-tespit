@@ -1,0 +1,16 @@
+{
+  "model": "Model A",
+  "loss": "MSE",
+  "threshold": 0.03266600891947746,
+  "threshold_method": "Doğrulama hatalarının 95. yüzdeliği",
+  "error_metric": "Ölçeklenmiş kayıt başına MSE",
+  "huber_delta": 1.0,
+  "features": [
+    "Temperature",
+    "Vibration",
+    "Pressure",
+    "Motor_RPM",
+    "Current",
+    "Working_Hours"
+  ]
+}

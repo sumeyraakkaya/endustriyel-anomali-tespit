@@ -1,0 +1,10 @@
+﻿Senaryo,Beklenen,Sonuç,Geçti,Ayrıntı
+Normal çalışma,NORMAL,NORMAL,True,"hata=0.0006, eşik=0.0327"
+Aşırı sıcaklık,ANOMALİ,ANOMALİ,True,"hata=6.8674, eşik=0.0327"
+Yüksek titreşim,ANOMALİ,ANOMALİ,True,"hata=4.2699, eşik=0.0327"
+Negatif motor devri,KONTROLLÜ HATA,KONTROLLÜ HATA,True,"Motor_RPM negatif olamaz, gelen değer: -500"
+Eksik sensör,KONTROLLÜ HATA,KONTROLLÜ HATA,True,Eksik sensör bilgisi: Pressure
+Metin girilmesi,KONTROLLÜ HATA,KONTROLLÜ HATA,True,"Current sayısal olmalı, gelen değer: 'yüksek'"
+Tüm değerler sıfır,KONTROLLÜ HATA,KONTROLLÜ HATA,True,Tüm sensörler sıfır: makine kapalı veya sensör bağlantısı kopuk
+"Aynı sensör, farklı notlar",Aynı sonuç,Aynı sonuç,True,"M-01 hata=0.000556, M-02 hata=0.000556"
+Kaydet / yeniden yükle,Eşleşme,Eşleşme,True,"450 kayıt, en büyük fark=4.7e-07"
