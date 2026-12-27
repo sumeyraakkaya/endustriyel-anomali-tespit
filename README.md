@@ -97,6 +97,7 @@ Dense katman parametresi = girdi × nöron + nöron (bias)
 | Normal çalışma | NORMAL (hata 0,0006) |
 | Aşırı sıcaklık (95) | ANOMALİ (6,87) |
 | Yüksek titreşim (4,0) | ANOMALİ (4,27) |
+| Düşük basınç (1,0) | ANOMALİ (3,82) |
 | Negatif motor devri | Kontrollü hata |
 | Eksik sensör | Kontrollü hata |
 | Metin girilmesi | Kontrollü hata |

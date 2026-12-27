@@ -6,5 +6,6 @@ Negatif motor devri,KONTROLLÜ HATA,KONTROLLÜ HATA,True,"Motor_RPM negatif olam
 Eksik sensör,KONTROLLÜ HATA,KONTROLLÜ HATA,True,Eksik sensör bilgisi: Pressure
 Metin girilmesi,KONTROLLÜ HATA,KONTROLLÜ HATA,True,"Current sayısal olmalı, gelen değer: 'yüksek'"
 Tüm değerler sıfır,KONTROLLÜ HATA,KONTROLLÜ HATA,True,Tüm sensörler sıfır: makine kapalı veya sensör bağlantısı kopuk
+Düşük basınç,ANOMALİ,ANOMALİ,True,"hata=3.8160, eşik=0.0327"
 "Aynı sensör, farklı notlar",Aynı sonuç,Aynı sonuç,True,"M-01 hata=0.000556, M-02 hata=0.000556"
 Kaydet / yeniden yükle,Eşleşme,Eşleşme,True,"450 kayıt, en büyük fark=4.7e-07"

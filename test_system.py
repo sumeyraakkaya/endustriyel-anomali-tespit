@@ -31,6 +31,7 @@ check("Negatif motor devri", {**NORMAL, "Motor_RPM": -500}, "KONTROLLÜ HATA")
 check("Eksik sensör", {k: v for k, v in NORMAL.items() if k != "Pressure"}, "KONTROLLÜ HATA")
 check("Metin girilmesi", {**NORMAL, "Current": "yüksek"}, "KONTROLLÜ HATA")
 check("Tüm değerler sıfır", dict.fromkeys(NORMAL, 0), "KONTROLLÜ HATA")
+check("Düşük basınç", {**NORMAL, "Pressure": 1.0}, "ANOMALİ")
 
 m1 = det.predict({**NORMAL, "Machine_ID": "M-01", "Maintenance_Note": "A-103", "Archived_Task": "A-102"})
 m2 = det.predict({**NORMAL, "Machine_ID": "M-02", "Maintenance_Note": "A-101", "Archived_Task": "A-108"})
